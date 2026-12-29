@@ -1,0 +1,506 @@
+{
+  "nextId": 1001,
+  "users": [
+    {
+      "id": 1,
+      "username": "kepala",
+      "passwordHash": "$2a$10$WeDNw.2CM0AmO2rXctaMgeR1XcuL20aeiZLKs5txeN7mbtnIOPZEG",
+      "name": "Hj. Romlah, M.Pd.I",
+      "role": "kepala",
+      "roleName": "Kepala Sekolah",
+      "status": "Aktif"
+    },
+    {
+      "id": 2,
+      "username": "guru",
+      "passwordHash": "$2a$10$NTWb4yPyXAlY5Lsy.ul/GeHL1y0fM5kJ0CNcjY2aXxvg4KOEbiZoC",
+      "name": "Ibu Siti Aminah, S.Pd.",
+      "role": "guru",
+      "roleName": "Guru",
+      "status": "Aktif"
+    },
+    {
+      "id": 3,
+      "username": "guru.ahmad",
+      "passwordHash": "$2a$10$NTWb4yPyXAlY5Lsy.ul/GeHL1y0fM5kJ0CNcjY2aXxvg4KOEbiZoC",
+      "name": "Bapak Ahmad Fauzi, S.Pd.",
+      "role": "guru",
+      "roleName": "Guru",
+      "status": "Aktif"
+    },
+    {
+      "id": 4,
+      "username": "guru.nur",
+      "passwordHash": "$2a$10$NTWb4yPyXAlY5Lsy.ul/GeHL1y0fM5kJ0CNcjY2aXxvg4KOEbiZoC",
+      "name": "Ibu Nurhayati, S.Pd.I",
+      "role": "guru",
+      "roleName": "Guru",
+      "status": "Aktif"
+    },
+    {
+      "id": 5,
+      "username": "operator",
+      "passwordHash": "$2a$10$tu1e.DH1cncRXEneyef82.uodEv.0k8.3UmXW/ikKvLl1WE9NHlcu",
+      "name": "Bimo Naufal",
+      "role": "operator",
+      "roleName": "Operator",
+      "status": "Aktif"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "nip": "197405122000032001",
+      "name": "Hj. Romlah, M.Pd.I",
+      "position": "Kepala Madrasah",
+      "category": "Pimpinan",
+      "contact": "0812-3456-7801",
+      "status": "Aktif"
+    },
+    {
+      "id": 2,
+      "nip": "198602152010012014",
+      "name": "Ibu Siti Aminah, S.Pd.",
+      "position": "Guru Kelas 1A",
+      "category": "Guru",
+      "contact": "0812-3456-7802",
+      "status": "Aktif"
+    },
+    {
+      "id": 3,
+      "nip": "198309082009011007",
+      "name": "Bapak Ahmad Fauzi, S.Pd.",
+      "position": "Guru Bahasa Indonesia",
+      "category": "Guru",
+      "contact": "0812-3456-7803",
+      "status": "Aktif"
+    },
+    {
+      "id": 4,
+      "nip": "199004222015022009",
+      "name": "Ibu Nurhayati, S.Pd.I",
+      "position": "Guru IPA & PAI",
+      "category": "Guru",
+      "contact": "0812-3456-7804",
+      "status": "Aktif"
+    },
+    {
+      "id": 5,
+      "nip": "198811102014031004",
+      "name": "Bapak Hendra Wijaya, S.Pd.",
+      "position": "Guru PJOK",
+      "category": "Guru",
+      "contact": "0812-3456-7805",
+      "status": "Aktif"
+    },
+    {
+      "id": 6,
+      "nip": "199507032020121011",
+      "name": "Bimo Naufal",
+      "position": "Operator Madrasah",
+      "category": "Staf",
+      "contact": "0812-3456-7806",
+      "status": "Aktif"
+    }
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "name": "1A",
+      "grade": "1",
+      "homeroom": "Ibu Siti Aminah, S.Pd.",
+      "room": "R-101",
+      "capacity": 28
+    },
+    {
+      "id": 2,
+      "name": "2B",
+      "grade": "2",
+      "homeroom": "Bapak Ahmad Fauzi, S.Pd.",
+      "room": "R-102",
+      "capacity": 30
+    },
+    {
+      "id": 3,
+      "name": "3A",
+      "grade": "3",
+      "homeroom": "Ibu Nurhayati, S.Pd.I",
+      "room": "R-201",
+      "capacity": 29
+    },
+    {
+      "id": 4,
+      "name": "4A",
+      "grade": "4",
+      "homeroom": "Bapak Hendra Wijaya, S.Pd.",
+      "room": "R-202",
+      "capacity": 27
+    }
+  ],
+  "subjects": [
+    {
+      "id": 1,
+      "code": "MTK",
+      "name": "Matematika",
+      "category": "Umum",
+      "status": "Aktif"
+    },
+    {
+      "id": 2,
+      "code": "BIN",
+      "name": "Bahasa Indonesia",
+      "category": "Umum",
+      "status": "Aktif"
+    },
+    {
+      "id": 3,
+      "code": "IPA",
+      "name": "Ilmu Pengetahuan Alam",
+      "category": "Umum",
+      "status": "Aktif"
+    },
+    {
+      "id": 4,
+      "code": "PAI",
+      "name": "Pendidikan Agama Islam",
+      "category": "Agama",
+      "status": "Aktif"
+    },
+    {
+      "id": 5,
+      "code": "BAR",
+      "name": "Bahasa Arab",
+      "category": "Agama",
+      "status": "Aktif"
+    },
+    {
+      "id": 6,
+      "code": "PJOK",
+      "name": "Pendidikan Jasmani",
+      "category": "Muatan Lokal",
+      "status": "Aktif"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "nis": "202601001",
+      "name": "Aisyah Putri Rahma",
+      "className": "1A",
+      "gender": "P",
+      "status": "Aktif"
+    },
+    {
+      "id": 2,
+      "nis": "202601002",
+      "name": "Muhammad Rayyan",
+      "className": "1A",
+      "gender": "L",
+      "status": "Aktif"
+    },
+    {
+      "id": 3,
+      "nis": "202602014",
+      "name": "Zahra Maulida",
+      "className": "2B",
+      "gender": "P",
+      "status": "Aktif"
+    },
+    {
+      "id": 4,
+      "nis": "202602015",
+      "name": "Fajar Nugroho",
+      "className": "2B",
+      "gender": "L",
+      "status": "Aktif"
+    },
+    {
+      "id": 5,
+      "nis": "202603022",
+      "name": "Nabila Azzahra",
+      "className": "3A",
+      "gender": "P",
+      "status": "Aktif"
+    },
+    {
+      "id": 6,
+      "nis": "202604008",
+      "name": "Rizky Pratama",
+      "className": "4A",
+      "gender": "L",
+      "status": "Aktif"
+    }
+  ],
+  "schedules": [
+    {
+      "id": 1,
+      "day": "Rabu",
+      "startTime": "07:00",
+      "endTime": "08:30",
+      "className": "1A",
+      "subject": "Matematika",
+      "teacher": "Ibu Siti Aminah, S.Pd.",
+      "teacherUsername": "guru"
+    },
+    {
+      "id": 2,
+      "day": "Rabu",
+      "startTime": "08:45",
+      "endTime": "10:15",
+      "className": "1A",
+      "subject": "Pendidikan Agama Islam",
+      "teacher": "Ibu Siti Aminah, S.Pd.",
+      "teacherUsername": "guru"
+    },
+    {
+      "id": 3,
+      "day": "Rabu",
+      "startTime": "08:30",
+      "endTime": "10:00",
+      "className": "2B",
+      "subject": "Bahasa Indonesia",
+      "teacher": "Bapak Ahmad Fauzi, S.Pd.",
+      "teacherUsername": "guru.ahmad"
+    },
+    {
+      "id": 4,
+      "day": "Rabu",
+      "startTime": "10:15",
+      "endTime": "11:45",
+      "className": "3A",
+      "subject": "Ilmu Pengetahuan Alam",
+      "teacher": "Ibu Nurhayati, S.Pd.I",
+      "teacherUsername": "guru.nur"
+    },
+    {
+      "id": 5,
+      "day": "Kamis",
+      "startTime": "07:00",
+      "endTime": "08:30",
+      "className": "4A",
+      "subject": "Pendidikan Jasmani",
+      "teacher": "Bapak Hendra Wijaya, S.Pd.",
+      "teacherUsername": "guru.ahmad"
+    }
+  ],
+  "attendances": [
+    {
+      "id": 1,
+      "scheduleId": 1,
+      "date": "2026-12-24",
+      "className": "1A",
+      "subject": "Matematika",
+      "teacher": "Ibu Siti Aminah, S.Pd.",
+      "teacherUsername": "guru",
+      "startTime": "07:00",
+      "endTime": "08:30",
+      "checkInTime": "06:58",
+      "status": "Hadir",
+      "lateMinutes": 0
+    },
+    {
+      "id": 2,
+      "scheduleId": 2,
+      "date": "2026-12-24",
+      "className": "1A",
+      "subject": "Pendidikan Agama Islam",
+      "teacher": "Ibu Siti Aminah, S.Pd.",
+      "teacherUsername": "guru",
+      "startTime": "08:45",
+      "endTime": "10:15",
+      "checkInTime": "",
+      "status": "Belum presensi",
+      "lateMinutes": 0
+    },
+    {
+      "id": 3,
+      "scheduleId": 3,
+      "date": "2026-12-24",
+      "className": "2B",
+      "subject": "Bahasa Indonesia",
+      "teacher": "Bapak Ahmad Fauzi, S.Pd.",
+      "teacherUsername": "guru.ahmad",
+      "startTime": "08:30",
+      "endTime": "10:00",
+      "checkInTime": "08:42",
+      "status": "Terlambat",
+      "lateMinutes": 12
+    },
+    {
+      "id": 4,
+      "scheduleId": 4,
+      "date": "2026-12-24",
+      "className": "3A",
+      "subject": "Ilmu Pengetahuan Alam",
+      "teacher": "Ibu Nurhayati, S.Pd.I",
+      "teacherUsername": "guru.nur",
+      "startTime": "10:15",
+      "endTime": "11:45",
+      "checkInTime": "",
+      "status": "Belum presensi",
+      "lateMinutes": 0
+    },
+    {
+      "id": 5,
+      "scheduleId": 1,
+      "date": "2026-12-23",
+      "className": "1A",
+      "subject": "Matematika",
+      "teacher": "Ibu Siti Aminah, S.Pd.",
+      "teacherUsername": "guru",
+      "startTime": "07:00",
+      "endTime": "08:30",
+      "checkInTime": "07:00",
+      "status": "Hadir",
+      "lateMinutes": 0
+    },
+    {
+      "id": 6,
+      "scheduleId": 3,
+      "date": "2026-12-23",
+      "className": "2B",
+      "subject": "Bahasa Indonesia",
+      "teacher": "Bapak Ahmad Fauzi, S.Pd.",
+      "teacherUsername": "guru.ahmad",
+      "startTime": "08:30",
+      "endTime": "10:00",
+      "checkInTime": "08:35",
+      "status": "Terlambat",
+      "lateMinutes": 5
+    }
+  ],
+  "materials": [
+    {
+      "id": 1,
+      "scheduleId": 1,
+      "date": "2026-12-24",
+      "className": "1A",
+      "subject": "Matematika",
+      "teacher": "Ibu Siti Aminah, S.Pd.",
+      "teacherUsername": "guru",
+      "title": "Penjumlahan & Pengurangan Bilangan Cacah",
+      "summary": "Latihan soal penjumlahan dan pengurangan dua angka dengan benda konkret di kelas.",
+      "fileName": "Materi-MTK-1A-Pertemuan4.pdf",
+      "storedFileName": "",
+      "mimeType": "application/pdf",
+      "fileSize": 842100,
+      "submittedAt": "08:40",
+      "deadlineAt": "08:50",
+      "status": "Tepat waktu"
+    },
+    {
+      "id": 2,
+      "scheduleId": 2,
+      "date": "2026-12-24",
+      "className": "1A",
+      "subject": "Pendidikan Agama Islam",
+      "teacher": "Ibu Siti Aminah, S.Pd.",
+      "teacherUsername": "guru",
+      "title": "—",
+      "summary": "Belum ada materi yang dikirim.",
+      "fileName": "",
+      "storedFileName": "",
+      "mimeType": "",
+      "fileSize": 0,
+      "submittedAt": "",
+      "deadlineAt": "10:35",
+      "status": "Belum diunggah"
+    },
+    {
+      "id": 3,
+      "scheduleId": 3,
+      "date": "2026-12-24",
+      "className": "2B",
+      "subject": "Bahasa Indonesia",
+      "teacher": "Bapak Ahmad Fauzi, S.Pd.",
+      "teacherUsername": "guru.ahmad",
+      "title": "Membaca Nyaring Teks Deskripsi",
+      "summary": "Siswa berlatih membaca kalimat sederhana dengan intonasi yang tepat.",
+      "fileName": "Rangkuman-BIN-2B.docx",
+      "storedFileName": "",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "fileSize": 215400,
+      "submittedAt": "10:28",
+      "deadlineAt": "10:20",
+      "status": "Terlambat"
+    },
+    {
+      "id": 4,
+      "scheduleId": 4,
+      "date": "2026-12-24",
+      "className": "3A",
+      "subject": "Ilmu Pengetahuan Alam",
+      "teacher": "Ibu Nurhayati, S.Pd.I",
+      "teacherUsername": "guru.nur",
+      "title": "—",
+      "summary": "Belum ada materi yang dikirim.",
+      "fileName": "",
+      "storedFileName": "",
+      "mimeType": "",
+      "fileSize": 0,
+      "submittedAt": "",
+      "deadlineAt": "12:05",
+      "status": "Belum diunggah"
+    },
+    {
+      "id": 5,
+      "scheduleId": 1,
+      "date": "2026-12-23",
+      "className": "1A",
+      "subject": "Matematika",
+      "teacher": "Ibu Siti Aminah, S.Pd.",
+      "teacherUsername": "guru",
+      "title": "Pengenalan Nilai Tempat Puluhan",
+      "summary": "Menentukan puluhan dan satuan pada bilangan 10–99.",
+      "fileName": "Slide-Nilai-Tempat.pptx",
+      "storedFileName": "",
+      "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "fileSize": 1542300,
+      "submittedAt": "08:45",
+      "deadlineAt": "08:50",
+      "status": "Tepat waktu"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": 1001,
+      "timestamp": "2026-12-27 16:47",
+      "username": "kepala",
+      "action": "Login ke sistem",
+      "target": "Kepala Sekolah",
+      "result": "Berhasil"
+    },
+    {
+      "id": 1,
+      "timestamp": "2026-12-24 06:58",
+      "username": "guru",
+      "action": "Mencatat presensi",
+      "target": "1A · Matematika",
+      "result": "Berhasil"
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-12-24 08:05",
+      "username": "operator",
+      "action": "Memperbarui jadwal",
+      "target": "Jadwal kelas 1A",
+      "result": "Berhasil"
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-12-24 08:40",
+      "username": "guru",
+      "action": "Mengunggah materi",
+      "target": "Materi-MTK-1A-Pertemuan4.pdf",
+      "result": "Berhasil"
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-12-24 08:42",
+      "username": "guru.ahmad",
+      "action": "Mencatat presensi (Terlambat 12 mnt)",
+      "target": "2B · Bahasa Indonesia",
+      "result": "Berhasil"
+    }
+  ]
+}
